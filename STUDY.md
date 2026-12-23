@@ -74,7 +74,7 @@ bargain, gas-station cable blame).
   and adds a weaker second punch; #4's brick/photos is close but "final
   form" is a stock anime joke. #2 (alarm hostage) and #3 (unionized) are
   fresh but need a beat more parsing; #1 reads in one breath.
-- **Tight:** 92 characters, no padding, clean punctuation, idiomatic.
+- **Tight:** 89 characters, no padding, clean punctuation, idiomatic.
 - **Distinct:** no rival title seen uses the warning-escalation or mirror
   angle, so it won't read as a copy in head-to-head judging.
 

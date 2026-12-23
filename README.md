@@ -6,7 +6,7 @@
 
 One funny line in English, in a dying phone's own voice: its excuse for
 giving up at 1% battery. `main.py` writes the line to `/output/entry.txt`
-(92 characters, within the 140-character cap) and prints it. See
+(89 characters, within the 140-character cap) and prints it. See
 `STUDY.md` for the judge brief, 36 candidates, and why this line won.
 
 ## Run it
